@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RailNova Booking</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+<nav class="navbar">
+<h1>🚆 RailNova</h1>
+<button>My Trips</button>
+</nav>
+
+<div class="hero-content">
+<h2>Book Your Next Train Journey</h2>
+<p>Fast, Secure & Comfortable Booking Experience</p>
+</div>
+</header>
+
+<section class="booking-box">
+
+<h3>Search Trains</h3>
+
+<div class="form-grid">
+<input type="text" placeholder="From Station">
+<input type="text" placeholder="To Station">
+<input type="date">
+
+<select>
+<option>1 Passenger</option>
+<option>2 Passengers</option>
+<option>3 Passengers</option>
+</select>
+</div>
+
+<button onclick="searchTrain()">Search Now</button>
+
+<p id="message"></p>
+
+</section>
+
+<section class="routes">
+<h3>Popular Routes</h3>
+
+<div class="cards">
+<div class="card">Delhi → Mumbai</div>
+<div class="card">Hyderabad → Chennai</div>
+<div class="card">Bangalore → Goa</div>
+<div class="card">Kolkata → Patna</div>
+</div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "train-booking-platform",
+  "version": "1.0.0",
+  "description": "Static Train Booking Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
